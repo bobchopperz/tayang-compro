@@ -11,7 +11,7 @@ import { translations, type Language } from '@/lib/translations';
 export default function Home() {
   // === State Management ===
   const [currentLang, setCurrentLang] = useState<Language>('EN');
-  const [navTheme, setNavTheme] = useState<'light' | 'dark'>('light'); // Default 'light' karena section pertama putih
+  const [navTheme, setNavTheme] = useState<'light' | 'dark'>('dark'); // Default 'dark' karena section 1 kini bertema gelap
 
   // === Refs untuk setiap section ===
   const sections = {
@@ -53,15 +53,26 @@ export default function Home() {
   }, []); // Hanya dijalankan sekali
 
   return (
-    <div className="flex flex-col min-h-screen font-sans">
+    <div className="flex flex-col min-h-screen">
       {/* Kirim state dan fungsi sebagai props ke Navbar */}
       <Navbar currentLang={currentLang} onLangChange={handleLangChange} navTheme={navTheme} />
       {/* Bungkus semua section dengan satu tag <main> */}
       <main>
-        {/* Section 1: Putih (Navbar Solid) */}
-        <section ref={sections.section1} data-theme="light" id="section1" className="flex min-h-screen flex-col items-center justify-center p-24 bg-white">
-          <h1 className="text-5xl font-bold mb-4 text-center text-neutral-700">{translations[currentLang].section1}</h1>
-            <span className="text-black text-center max-w-lg">{translations[currentLang].placeholderText}</span>
+        {/* Section 1: Background Image (Navbar Transparan) */}
+        <section
+          ref={sections.section1}
+          data-theme="dark"
+          id="section1"
+          className="relative flex min-h-screen flex-col items-center justify-center p-24 bg-cover bg-center"
+          style={{ backgroundImage: "url('/coal-truct-resize.jpg')" }}
+        >
+          {/* Overlay Gelap */}
+          <div className="absolute inset-0 bg-black/60 z-10"></div>
+          {/* Konten Teks */}
+          <div className="relative z-20 text-center">
+            <h1 className="text-5xl font-bold mb-4 text-white [text-shadow:0_2px_4px_rgb(0_0_0_/_0.5)]">{translations[currentLang].section1}</h1>
+            <span className="text-neutral-200 max-w-lg [text-shadow:0_2px_4px_rgb(0_0_0_/_0.5)]">{translations[currentLang].placeholderText}</span>
+          </div>
         </section>
 
         {/* Section 2: Hitam (Navbar Transparan) */}
