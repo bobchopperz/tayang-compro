@@ -64,6 +64,9 @@ const Navbar = ({ currentLang, onLangChange, navTheme }: NavbarProps) => {
                             <Link href="#section2" className={`px-3 py-2 rounded-md text-base font-medium transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-white hover:text-gray-200 [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>
                                 {translations[currentLang].about}
                             </Link>
+                            <Link href="#section3" className={`px-3 py-2 rounded-md text-base font-medium transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-white hover:text-gray-200 [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>
+                                {translations[currentLang].services}
+                            </Link>
                             <Link href="#section6" className={`px-3 py-2 rounded-md text-base font-medium transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-white hover:text-gray-200 [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>
                                 {translations[currentLang].contact}
                             </Link>
@@ -117,6 +120,9 @@ const Navbar = ({ currentLang, onLangChange, navTheme }: NavbarProps) => {
                                     </Link>
                                     <Link href="#section2" onClick={() => setMobileMenuOpen(false)} className={`block px-4 py-3 text-base transition-colors ${isLight ? 'text-gray-700 hover:bg-gray-100' : 'text-gray-200 hover:bg-white/10'}`} role="menuitem">
                                         {translations[currentLang].about}
+                                    </Link>
+                                    <Link href="#section3" onClick={() => setMobileMenuOpen(false)} className={`block px-4 py-3 text-base transition-colors ${isLight ? 'text-gray-700 hover:bg-gray-100' : 'text-gray-200 hover:bg-white/10'}`} role="menuitem">
+                                        {translations[currentLang].services}
                                     </Link>
                                     <Link href="#section6" onClick={() => setMobileMenuOpen(false)} className={`block px-4 py-3 text-base transition-colors ${isLight ? 'text-gray-700 hover:bg-gray-100' : 'text-gray-200 hover:bg-white/10'}`} role="menuitem">
                                         {translations[currentLang].contact}
