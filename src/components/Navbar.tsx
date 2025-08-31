@@ -45,13 +45,13 @@ const Navbar = ({ currentLang, onLangChange, navTheme }: NavbarProps) => {
                     <div className="flex">
                         <Link href="/" className="flex-shrink-0 flex items-center gap-4 text-xl">
                             <Image
-                                src="/logo-fix.png" // Anda bisa mengganti ini dengan logo Anda
-                                alt="Tayang Group Logo"
+                                src="/hendles-logo.png"
+                                alt="Hendles Builders Logo"
                                 width={50}
                                 height={10}
                                 priority
                             />
-                            <span className={`font-medium tracking-wide transition-colors ${isLight ? 'text-stone-800' : 'text-white [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>Tayang Group Indonesia</span>
+                            <span className={`font-medium tracking-wide transition-colors ${isLight ? 'text-stone-800' : 'text-white [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>Hendles Builders</span>
                         </Link>
                     </div>
                     {/* Right Section: Nav Links + Language Switcher */}

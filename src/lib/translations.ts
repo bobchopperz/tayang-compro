@@ -15,7 +15,7 @@ export const translations = {
         section6: 'Bagian 6',
         footerRights: 'Hak Cipta Dilindungi Undang-Undang.',
         placeholderText: 'aku cinta bahasa indonesia',
-        profile_p1: 'Didirikan pada tahun 2024, PT TAYANG GROUP INDONESIA adalah lembaga investasi pertambangan di Indonesia sebagai anggota dari Pro Eligible Investment Limited, sebuah perusahaan manajemen aset dan investasi proyek yang berbasis di Hong Kong, dengan investasi global di bidang energi, mineral, dan perdagangan komoditas terintegrasi di seluruh China, Amerika Selatan, dan Asia Tenggara. Tim inti kami memiliki lebih dari 25 tahun pengalaman dalam manajemen dana dan pemasaran komoditas.',
+        profile_p1: 'Didirikan pada tahun 2024, Hendles Builders adalah lembaga investasi pertambangan di Indonesia sebagai anggota dari Pro Eligible Investment Limited, sebuah perusahaan manajemen aset dan investasi proyek yang berbasis di Hong Kong, dengan investasi global di bidang energi, mineral, dan perdagangan komoditas terintegrasi di seluruh China, Amerika Selatan, dan Asia Tenggara. Tim inti kami memiliki lebih dari 25 tahun pengalaman dalam manajemen dana dan pemasaran komoditas.',
         profile_p2: 'Investor dan mitra kami termasuk entitas terkemuka seperti Weiqiao Pioneering, produsen tekstil dan aluminium terbesar di dunia; Mercuria, salah satu perusahaan perdagangan energi dan komoditas terintegrasi terkemuka di dunia; Far East Horizon, perusahaan penyewaan mesin terbesar di China.',
         profile_p3: 'Jaringan dan pengalaman kami yang luas di pasar energi dan mineral global menempatkan kami pada posisi yang baik untuk memanfaatkan peluang-peluang ini dan berkontribusi pada pertumbuhan yang berkelanjutan.',
     },
@@ -31,7 +31,7 @@ export const translations = {
         section6: 'Section 6',
         footerRights: 'All Rights Reserved.',
         placeholderText: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse malesuada lacus ex, sit amet blandit leo lobortis eget.',
-        profile_p1: 'Established in 2024, PT TAYANG GROUP INDONESIA is a indonesia mine investment institution as member of Pro Eligible Investment Limited is a Hong Kong-based asset management and project investments, with global investments in energy, minerals, and integrated commodities trading across China, South America and Southeast Asia. Our core teams have more than 25 years of experience in fund management and commodity marketing.',
+        profile_p1: 'Established in 2024, Hendles Builders is a indonesia mine investment institution as member of Pro Eligible Investment Limited is a Hong Kong-based asset management and project investments, with global investments in energy, minerals, and integrated commodities trading across China, South America and Southeast Asia. Our core teams have more than 25 years of experience in fund management and commodity marketing.',
         profile_p2: 'Our investors and partners include prominent entities such as Weiqiao Pioneering , the largest textile and aluminum manufacturer in the world; Mercuria, one of the leading integrated energy and commodity trading companies in the world; Far East Horizon, the biggest machinery leasing company in China.',
         profile_p3: 'Our extensive network and experience in the global energy and minerals market make us well-positioned to capitalize on these opportunities and contribute to sustainable growth.',
     }
