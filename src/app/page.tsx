@@ -1,6 +1,6 @@
 'use client'; // Jadikan Client Component untuk mengelola state
 
-import { useState, useEffect, useRef, useMemo } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Modal from '@/components/Modal';
@@ -17,24 +17,15 @@ export default function Home() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [modalContent, setModalContent] = useState({ title: '', description: '' });
 
-  // === Refs untuk setiap section (didefinisikan di top-level) ===
-  const s1 = useRef<HTMLElement>(null);
-  const s2 = useRef<HTMLElement>(null);
-  const s3 = useRef<HTMLElement>(null);
-  const s4 = useRef<HTMLElement>(null);
-  const s5 = useRef<HTMLElement>(null);
-  const s6 = useRef<HTMLElement>(null);
-
-  // Buat objek yang stabil menggunakan useMemo agar tidak memicu useEffect kembali.
-  // Karena refs (s1, s2, etc.) stabil, objek ini hanya akan dibuat sekali.
-  const sections = useMemo(() => ({
-    section1: s1,
-    section2: s2,
-    section3: s3,
-    section4: s4,
-    section5: s5,
-    section6: s6,
-  }), [s1, s2, s3, s4, s5, s6]);
+  // === Refs untuk setiap section ===
+  const sections = {
+    section1: useRef<HTMLElement>(null),
+    section2: useRef<HTMLElement>(null),
+    section3: useRef<HTMLElement>(null),
+    section4: useRef<HTMLElement>(null),
+    section5: useRef<HTMLElement>(null),
+    section6: useRef<HTMLElement>(null),
+  };
 
   const handleLangChange = (lang: Language) => {
       setCurrentLang(lang);
@@ -86,7 +77,7 @@ export default function Home() {
     });
 
     return () => observer.disconnect();
-  }, [sections]); // Menambahkan `sections` yang sudah stabil ke dependency array
+  }, []); // Hanya dijalankan sekali
 
   return (
     <div className="flex flex-col min-h-screen">

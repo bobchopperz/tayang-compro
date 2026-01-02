@@ -75,11 +75,11 @@ const Navbar = ({ currentLang, onLangChange, navTheme }: NavbarProps) => {
                         {/* Language Switcher */}
                         <div className="ml-6 flex items-center space-x-2 text-base font-medium">
                             {/*<Globe size={18} className={`transition-colors ${isLight ? 'text-stone-600' : 'text-white'}`} /> opsi logo globe*/}
-                            {currentLang === 'ID' ? (
-                                <span className={`font-bold cursor-default transition-colors ${isLight ? 'text-stone-900' : 'text-white [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>ID</span>
+                            {currentLang === 'ZH' ? (
+                                <span className={`font-bold cursor-default transition-colors ${isLight ? 'text-stone-900' : 'text-white [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>ZH</span>
                             ) : (
-                                <button onClick={() => onLangChange('ID')} className={`transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-white hover:text-gray-200 [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>
-                                    ID
+                                <button onClick={() => onLangChange('ZH')} className={`transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-white hover:text-gray-200 [text-shadow:0_1px_3px_rgb(0_0_0_/_0.4)]'}`}>
+                                    ZH
                                 </button>
                             )}
                             <span className={`transition-colors ${isLight ? 'text-stone-300' : 'text-white/50'}`}>|</span>
@@ -133,10 +133,10 @@ const Navbar = ({ currentLang, onLangChange, navTheme }: NavbarProps) => {
 
                                     {/* Mobile Language Switcher */}
                                     <div className="px-4 py-2 flex items-center justify-center space-x-2 text-base font-medium">
-                                        {currentLang === 'ID' ? (
-                                            <span className={`font-bold ${isLight ? 'text-stone-900' : 'text-white'}`}>ID</span>
+                                        {currentLang === 'ZH' ? (
+                                            <span className={`font-bold ${isLight ? 'text-stone-900' : 'text-white'}`}>ZH</span>
                                         ) : (
-                                            <button onClick={() => onLangChange('ID')} className={`transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-gray-300 hover:text-white'}`}>ID</button>
+                                            <button onClick={() => onLangChange('ZH')} className={`transition-colors ${isLight ? 'text-stone-600 hover:text-stone-900' : 'text-gray-300 hover:text-white'}`}>ZH</button>
                                         )}
                                         <span className={`transition-colors ${isLight ? 'text-stone-300' : 'text-white/50'}`}>|</span>
                                         {currentLang === 'EN' ? (
